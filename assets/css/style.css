@@ -1,0 +1,33 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f5f5f5;
+  margin: 0; padding: 20px;
+  color: #333;
+}
+.container {
+  max-width: 700px;
+  margin: 0 auto;
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+#upload-section {
+  margin-bottom: 15px;
+}
+#restrictions span {
+  margin-right: 15px;
+  cursor: help;
+}
+#gallery {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+#gallery img {
+  width: 120px;
+  height: 90px;
+  object-fit: cover;
+  border-radius: 5px;
+  box-shadow: 0 0 5px rgba(0,0,0,0.15);
+}

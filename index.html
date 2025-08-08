@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Загрузка и конвертация изображений</title>
+<link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+<div class="container">
+  <h1>Загрузка изображений</h1>
+  <div id="upload-section">
+    <form id="upload-form" enctype="multipart/form-data" method="POST" action="upload.php">
+      <input type="file" id="file-input" name="files[]" accept=".jpg,.jpeg,.png,.webp" multiple required />
+      <button type="submit">Загрузить</button>
+    </form>
+    <div id="restrictions">
+      <span title="Максимальный размер файла: 50 МБ">📁 50 МБ макс</span>
+      <span title="Поддерживаемые форматы: jpg, jpeg, png, webp">📷 JPG, JPEG, PNG, WEBP</span>
+      <span title="Файлы хранятся 30 дней">⏳ Хранение 30 дней</span>
+    </div>
+  </div>
+  <h2>5 последних загруженных фото</h2>
+  <div id="gallery"></div>
+  <hr />
+  <a href="convert.php">Перейти к конвертации изображений</a> | <a href="admin/index.php">Админ-панель</a>
+</div>
+<script src="assets/js/script.js"></script>
+</body>
+</html>
